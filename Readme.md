@@ -1,7 +1,4 @@
-⚠️ Be sure to check out the next generation of analytics.js! https://github.com/segmentio/analytics-next 🎉 
-If you have an existing JavaScript source with Segment, you can enable Analytics Next in the settings of the source.
 
-# Analytics.js
 
 Analytics.js makes it easy to collect customer data and send it to many different tools using a single, unified API.
 
